@@ -1,4 +1,4 @@
-kind: pod
+kind: Pod
 apiVersion: v1
 metadata:
   name: ngnix 
@@ -6,4 +6,4 @@ spec:    # one pod can contain multiple containers
   containers:
   - name: ngnix
     image: ngnix
-    
+
