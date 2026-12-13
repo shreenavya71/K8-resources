@@ -1,7 +1,7 @@
 kind: Pod
 apiVersion: v1
 metadata:
-  name: multi-containerS
+  name: multi-containers
   namespace: expense
 spec:
   containers:
