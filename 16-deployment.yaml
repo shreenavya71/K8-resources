@@ -23,6 +23,12 @@ spec:
     spec:
       containers:     # conatiner labels
       - name: nginx
-        image: joindevops/nginx.1.0     # this is the image pushed into the decker hub, refer Docker-files DEPLOYMENT for image in dockerhub
+        image: joindevops/deployment:1.0    # this is the image pushed into the decker hub, refer Docker-files DEPLOYMENT for image in dockerhub
         ports:
         - containerPort: 80
+---
+Kind: Service
+apiVersion: v1
+metadata:
+  name: nginx
+spec:
