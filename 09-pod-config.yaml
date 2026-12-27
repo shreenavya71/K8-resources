@@ -1,0 +1,12 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: pod-cofig
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    envFrom:          # Refering environment variables from 08-config-map.yaml, it imports multiple variables from source
+    - configMapRef:
+        name: myconfig      # config map name
+

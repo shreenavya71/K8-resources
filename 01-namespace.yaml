@@ -1,0 +1,4 @@
+apiVersion: v1  # version
+kind: Namespace   #kind of resource we are creating
+metadata: 
+  name: expense    # name of the namespace
